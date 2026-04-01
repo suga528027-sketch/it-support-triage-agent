@@ -1,3 +1,12 @@
+---
+title: IT Triage Agent
+emoji: 🤖
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+pinned: false
+---
+
 # AI IT Support Ticket Triage Agent
 
 This is a true AI Agent for IT Support using the ReAct (Reason-Act-Observe) pattern. It relies on Claude's tool use (function calling) capabilities to autonomously reason through IT tickets and interact with a mock persistent state (ChromaDB + SQLite).
