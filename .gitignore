@@ -1,0 +1,22 @@
+# Local environment variables
+.env
+.env.test
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Database and Data (important for keeping project fresh)
+chroma_data/
+tickets.db
+*.db-journal
+
+# Streamlit/OS files
+.streamlit/
+.DS_Store
+Thumbs.db
