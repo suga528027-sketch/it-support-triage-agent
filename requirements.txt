@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+anthropic
+sentence-transformers
+chromadb
+scikit-learn
+streamlit
+numpy
+pandas
+plotly
+instructor
+python-dotenv
+requests
